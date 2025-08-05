@@ -4,3 +4,5 @@
 
 The sky is blue
 
+blue is the color.
+
